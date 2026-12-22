@@ -1,0 +1,12 @@
+POST http://localhost:3000/student
+Content-Type: application/json
+
+{
+    "name": "Fidel",
+    "age": 20,
+    "description": "Campus",
+    "present": true
+}
+###
+GET http://localhost:3000/student
+
